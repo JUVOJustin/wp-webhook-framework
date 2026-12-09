@@ -60,7 +60,7 @@
     "php-stubs/acf-pro-stubs": "^6",
     "szepeviktor/phpstan-wordpress": "^v2.0.1",
     "phpstan/extension-installer": "^1.1",
-    "php-stubs/wp-cli-stubs": "^2",
+    "php-stubs/wp-cli-stubs": "^2 || ^3",
     "yoast/phpunit-polyfills": "^4.0",
     "wp-coding-standards/wpcs": "^3.1.0"
   },
