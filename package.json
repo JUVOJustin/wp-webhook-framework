@@ -18,8 +18,8 @@
     "test:concurrency": "wp-env run cli --env-cwd=wp-content/wpwf-framework timeout -k 5 90 php tests/concurrent-stacks.php"
   },
   "devDependencies": {
-    "@wordpress/env": "11.1.0",
-    "lefthook": "2.2.2",
+    "@wordpress/env": "12.3.0",
+    "lefthook": "2.3.1",
     "only-allow": "1.2.2"
   },
   "packageManager": "pnpm@12.16.1"
